@@ -1,9 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mihango-web",
-  "compatibility_date": "2026-09-07",
+  "compatibility_date": "2026-12-18",
   "compatibility_flags": ["nodejs_compat"],
-  "pages_build_output_dir": "./dist",
+  "main": "./dist/_worker.js/index.js",
+  "assets": {
+    "directory": "./dist"
+  },
   "observability": {
     "enabled": true
   }
