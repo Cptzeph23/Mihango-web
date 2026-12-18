@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/education",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 2270,
+      "bodyTextHash": "eb8d8dfb962143e5ae2e05b82fb78e1699675c3f42343c3c0d2a733369295c11",
+      "bodyTextPrefix": "Pearson Edexcel Accredited Centre · Njiru Sub-County, Nairobi, K",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/education.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 2095,
+      "bodyTextHash": "8f35bd13602965f431ac325b490568f7d61f94f360f62e59fc6ba50f18aeb0c2",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR EDUCATION How we teach Three academic s",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/education-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/education.json"
+}

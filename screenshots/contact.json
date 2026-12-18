@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8080/contact",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1276,
+      "bodyTextHash": "db33820fc377d667ae73ae811201a4dc27648996f724324ab6e9c57fdca7146e",
+      "bodyTextPrefix": "Pearson Edexcel Accredited Centre · Mihango, Nairobi, Kenya +254",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [
+        "Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\nhttps://react.dev/link/hydration-mismatch\n\n  ...\n    <SafeFragment fallback={null}>\n      <MatchesInner>\n        <CatchBoundary getResetKey={function getResetKey} onCatch={function}>\n          <MatchImpl routeId=\"__root__\">\n            <MatchView router={{...}} match={{id:\"__root__/\", ...}}>\n              <SafeFragment>\n                <SafeFragment fallback={null}>\n                  <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n                    <SafeFragment fallback={function fallback}>\n                      <MatchInnerImpl match={{id:\"__root__/\", ...}}>\n                        <TSRComponent>\n                          <html lang=\"en\" className=\"antialiased\" suppressHydrationWarning={true}>\n                            <head>\n                              <style>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n+                             <link rel=\"stylesheet\" href=\"/src/styles.css?t=1790176055071\">\n-                             <link rel=\"stylesheet\" href=\"/src/styles.css\">\n                              ...\n                            ...\n"
+      ],
+      "screenshot": "/workspace/screenshots/contact.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1104,
+      "bodyTextHash": "996d3dd42f14d77cc73a818534c52e3792a094c455c89c54364d01fe8130e7d6",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR VISIT US Contact The school office is i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [
+        "Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\nhttps://react.dev/link/hydration-mismatch\n\n  ...\n    <SafeFragment fallback={null}>\n      <MatchesInner>\n        <CatchBoundary getResetKey={function getResetKey} onCatch={function}>\n          <MatchImpl routeId=\"__root__\">\n            <MatchView router={{...}} match={{id:\"__root__/\", ...}}>\n              <SafeFragment>\n                <SafeFragment fallback={null}>\n                  <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n                    <SafeFragment fallback={function fallback}>\n                      <MatchInnerImpl match={{id:\"__root__/\", ...}}>\n                        <TSRComponent>\n                          <html lang=\"en\" className=\"antialiased\" suppressHydrationWarning={true}>\n                            <head>\n                              <style>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n                              <link>\n+                             <link rel=\"stylesheet\" href=\"/src/styles.css?t=1790176055071\">\n-                             <link rel=\"stylesheet\" href=\"/src/styles.css\">\n                              ...\n                            ...\n"
+      ],
+      "screenshot": "/workspace/screenshots/contact-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/contact.json"
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/enquire",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1611,
+      "bodyTextHash": "9b8085efef922d3d0cc5ea2f44e9fc5a84e2528d39aded26fc9ae687d1ae5488",
+      "bodyTextPrefix": "Pearson Edexcel Approved Centre · Njiru Sub-County, Nairobi, Ken",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/enquire.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1438,
+      "bodyTextHash": "68c51b0914f4317e0262bb03aed6bf0630e7c2cdd6c16cb5bdd6aa87999c5a51",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR ADMISSIONS Enquire now Tell us about th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/enquire-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/enquire.json"
+}

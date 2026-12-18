@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/leadership",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 3790,
+      "bodyTextHash": "8f1a2f9d60500fcd0257f9f2b9ce6e8bc08f34deb8b4df3d5f180db31ff9cbde",
+      "bodyTextPrefix": "Pearson Edexcel Accredited Centre · PW9W+WG8, Nairobi +254 728 2",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/leadership.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 3624,
+      "bodyTextHash": "4f7078491db2e3794035d00fd0afb978e8a2ff2aed1543faa507449613e5ee76",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR ADMINISTRATION Administration The Direc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/leadership-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/leadership.json"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mihang'o Junior & Senior High School",
+  "short_name": "Mihang'o",
+  "description": "Fountain of Excellence. CBE, British curriculum and 8-4-4 in Mihango, Nairobi.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#fbf8f3",
+  "theme_color": "#7A1F24",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

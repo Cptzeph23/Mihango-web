@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 3990,
+      "bodyTextHash": "9ba28db53106ca9408bdb33a7316b0a1f527557c7c2ae0a11ffc71b80f6d06b0",
+      "bodyTextPrefix": "Pearson Edexcel Accredited Centre · Mihango, Nairobi, Kenya +254",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 3805,
+      "bodyTextHash": "ae662ad31a45e8f6ed079b16cee991584d859c29fae1f05397d02f42ffa040a1",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR PEARSON EDEXCEL ACCREDITED CENTRE Welco",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

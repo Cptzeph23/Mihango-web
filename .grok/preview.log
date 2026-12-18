@@ -1,0 +1,516 @@
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 8/31/2026, 10:13:44 PM     │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 8/31/2026, 10:14:53 PM     │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 9/2/2026, 1:50:12 PM       │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 9/4/2026, 3:26:20 PM       │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ─────────────╮
+ │                                     │
+ │  - Build Directory: .vercel/output  │
+ │  - Date: 9/4/2026, 3:39:31 PM       │
+ │  - Nitro Version: 3.0.260610-beta   │
+ │  - Nitro Preset: vercel             │
+ │                                     │
+ ╰─────────────────────────────────────╯
+
+  ➜  Local:   http://127.0.0.1:8081/
+
+> preview
+> node scripts/with-app-env.mjs vite preview
+
+
+ ╭────────── [Build Info] ────────────╮
+ │                                    │
+ │  - Build Directory: dist           │
+ │  - Date: 9/7/2026, 1:13:08 AM      │
+ │  - Nitro Version: 3.0.260610-beta  │
+ │  - Nitro Preset: cloudflare-pages  │
+ │                                    │
+ ╰────────────────────────────────────╯
+
+ℹ Spawning preview server...
+ℹ npx wrangler --cwd ./ pages dev
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUnknown argument: host[0m
+
+
+wrangler
+
+COMMANDS
+  wrangler docs [search..]        📚 Open Wrangler's command documentation in your browser
+  wrangler complete [shell]       ⌨️ Generate and handle shell completions
+  wrangler init [name]            📥 Initialize a basic Worker
+  wrangler dev [script]           👂 Start a local server for developing your Worker
+  wrangler deploy [path]          🆙 Deploy a Worker to Cloudflare
+  wrangler preview [script]       👀 Create a Preview deployment of the current Worker [private beta]
+  wrangler setup                  🪄 Setup a project to work on Cloudflare
+  wrangler deployments            🚢 List and view the current and past deployments for your Worker
+  wrangler rollback [version-id]  🔙 Rollback a deployment for a Worker
+  wrangler versions               🫧 List, view, upload and deploy Versions of your Worker to Cloudflare
+  wrangler triggers               🎯 Updates the triggers of your current deployment [experimental]
+  wrangler delete [name]          🗑️ Delete a Worker from Cloudflare
+  wrangler tail [worker]          🦚 Start a log tailing session for a Worker
+  wrangler secret                 🤫 Generate a secret that can be referenced in a Worker
+  wrangler types [path]           📝 Generate types from your Worker configuration
+
+  wrangler kv                     🗂️ Manage Workers KV Namespaces
+  wrangler artifacts              🧱 Manage Artifacts namespaces and repos [private beta]
+  wrangler queues                 📬 Manage Workers Queues
+  wrangler r2                     📦 Manage R2 buckets & objects
+  wrangler d1                     🗄️ Manage Workers D1 databases
+  wrangler vectorize              🧮 Manage Vectorize indexes
+  wrangler hyperdrive             🚀 Manage Hyperdrive databases
+  wrangler flagship               🚩 Manage Flagship apps and feature flags [open beta]
+  wrangler turnstile              🛡️ Manage Turnstile widgets [alpha]
+  wrangler tunnel                 🚇 Manage Cloudflare Tunnels [experimental]
+  wrangler ai-search              🔍 Manage AI Search instances [open beta]
+  wrangler websearch              🔎 Run queries against Cloudflare Web Search [experimental]
+  wrangler cert                   🪪 Manage client mTLS certificates and CA certificate chains used for secured connections [open beta]
+  wrangler pages                  ⚡️ Configure Cloudflare Pages
+  wrangler mtls-certificate       🪪 Manage certificates used for mTLS connections
+  wrangler containers             📦 Manage Containers
+  wrangler dispatch-namespace     🏗️ Manage dispatch namespaces
+  wrangler ai                     🤖 Manage AI models
+  wrangler browser                🌐 Manage Browser Run sessions [open beta]
+  wrangler agent-memory           🧠 Manage Agent Memory namespaces [private beta]
+  wrangler secrets-store          🔐 Manage the Secrets Store [open beta]
+  wrangler workflows              🔁 Manage Workflows
+  wrangler pipelines              🚰 Manage Cloudflare Pipelines [open beta]
+  wrangler vpc                    🌐 Manage VPC [open beta]
+  wrangler email                  Manage Cloudflare Email services [open beta]
+  wrangler login                  🔓 Login to Cloudflare
+  wrangler logout                 🚪 Logout from Cloudflare
+  wrangler whoami                 🕵️ Retrieve your user information
+  wrangler auth                   🔐 Manage authentication
+
+GLOBAL FLAGS
+  -c, --config          Path to Wrangler configuration file  [string]
+      --cwd             Run as if Wrangler was started in the specified directory instead of the current working directory  [string]
+  -e, --env             Environment to use for operations, and for selecting .env and .dev.vars files  [string]
+      --env-file        Path to an .env file to load - can be specified multiple times - values from earlier files are overridden by values in later files  [array]
+  -h, --help            Show help  [boolean]
+      --install-skills  Install Cloudflare skills for detected AI coding agents before running the command  [boolean] [default: false]
+      --profile         Use a specific auth profile  [string]
+  -v, --version         Show version number  [boolean]
+
+Please report any issues to https://github.com/cloudflare/workers-sdk/issues/new/choose
+🪵  Logs were written to "/root/.config/.wrangler/logs/wrangler-2026-09-07_01-13-25_111.log"
+
+ ERROR  [nitro] Preview server exited with code 1
+
+error when starting preview server:
+GetPortError: Timeout waiting for port 35905 after 20 retries with 500ms interval.
+    at waitForPort (file:///workspace/node_modules/nitro/dist/node_modules/get-port-please/dist/index.mjs:344:9)
+    at async runPreviewCommand (file:///workspace/node_modules/nitro/dist/_chunks/nitro2.mjs:104:2)
+    at async startPreview (file:///workspace/node_modules/nitro/dist/_chunks/nitro2.mjs:30:10)
+    at async BasicMinimalPluginContext.configurePreviewServer (file:///workspace/node_modules/nitro/dist/vite.mjs:140:20)
+    at async preview (file:///workspace/node_modules/vite/dist/node/chunks/node.js:35843:91)
+    at async CAC.<anonymous> (file:///workspace/node_modules/vite/dist/node/cli.js:807:18)
+
+> preview
+> node scripts/with-app-env.mjs wrangler pages dev dist --ip 127.0.0.1 --port 8081
+
+
+ ⛅️ wrangler 4.129.0
+────────────────────
+Using redirected Wrangler configuration.
+ - Configuration being used: "dist/_worker.js/wrangler.json"
+ - Original user's configuration: "wrangler.toml"
+ - Deploy configuration file: ".wrangler/deploy/config.json"
+Attaching additional modules:
+┌──────────────────────────────────────────────┬──────┬─────────────┐
+│ Name                                         │ Type │ Size        │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _chunks/ssr-renderer.mjs                     │ esm  │ 0.94 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/@radix-ui/react-compose-refs+[...].mjs │ esm  │ 16.46 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/@radix-ui/react-label+[...].mjs        │ esm  │ 14.96 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/@tanstack/react-router+[...].mjs       │ esm  │ 631.07 KiB  │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/@tanstack/router-core+[...].mjs        │ esm  │ 120.20 KiB  │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/class-variance-authority+clsx.mjs      │ esm  │ 3.10 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/h3+rou3+srvx.mjs                       │ esm  │ 13.91 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/h3-v2+rou3.mjs                         │ esm  │ 9.60 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/lucide-react.mjs                       │ esm  │ 9.57 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/tailwind-merge.mjs                     │ esm  │ 86.07 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/tanstack__history.mjs                  │ esm  │ 11.77 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _libs/zod.mjs                                │ esm  │ 122.47 KiB  │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _runtime.mjs                                 │ esm  │ 1.41 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/about-BN6WJQiL.mjs                      │ esm  │ 7.98 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/admissions-Dxjdq3ml.mjs                 │ esm  │ 5.17 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/american-D3Nu0ozL.mjs                   │ esm  │ 3.33 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/british-C9phYVAv.mjs                    │ esm  │ 10.26 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/cbc-ClI5B0P_.mjs                        │ esm  │ 4.57 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/contact-B_LMHhhm.mjs                    │ esm  │ 4.47 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/cta-band-Cki_mzHz.mjs                   │ esm  │ 1.75 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/education-fSbyKy_B.mjs                  │ esm  │ 9.53 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/empty-plugin-adapters-D9UWiqvJ.mjs      │ esm  │ 0.22 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/enquire-CpNtXicV.mjs                    │ esm  │ 2.48 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/enquire-form-Dy1DKE6c.mjs               │ esm  │ 7.83 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/facilities-D4MP4Mf7.mjs                 │ esm  │ 2.22 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/gallery-K50msyft.mjs                    │ esm  │ 2.25 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/islamic-v1P0W6we.mjs                    │ esm  │ 3.85 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/junior-DQxHstsg.mjs                     │ esm  │ 5.42 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/kcse-B075yg4u.mjs                       │ esm  │ 3.23 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/leadership-xznq-Asp.mjs                 │ esm  │ 8.13 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/news-Ce-8Uj_n.mjs                       │ esm  │ 1.80 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/page-hero-DwpZFwki.mjs                  │ esm  │ 1.45 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/pathways-9E0eyxzz.mjs                   │ esm  │ 3.61 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/pearson-mark-CfNOfu4D.mjs               │ esm  │ 1.32 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/profile-photo-DHfGlIhb.mjs              │ esm  │ 0.95 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/router-B_6gqDxp.mjs                     │ esm  │ 51.03 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/routes-BwGNbvdV.mjs                     │ esm  │ 22.54 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/school-life-BUJQjRDm.mjs                │ esm  │ 4.52 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/school-map-C4bFCLIT.mjs                 │ esm  │ 1.81 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/senior-B_un2THD.mjs                     │ esm  │ 4.85 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/sports-Dbh6-al9.mjs                     │ esm  │ 4.48 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/ssr.mjs                                 │ esm  │ 59.58 KiB   │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/start-5Z2QO8AU.mjs                      │ esm  │ 0.14 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _ssr/visit-CAu7KstN.mjs                      │ esm  │ 2.52 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ _tanstack-start-manifest_v-xRzTYeFv.mjs      │ esm  │ 5.68 KiB    │
+├──────────────────────────────────────────────┼──────┼─────────────┤
+│ Total (45 modules)                           │      │ 1290.52 KiB │
+└──────────────────────────────────────────────┴──────┴─────────────┘
+✨ Compiled Worker successfully
+✨ Parsed 0 valid redirect rules.
+✨ Parsed 1 valid header rule.
+Using redirected Wrangler configuration.
+ - Configuration being used: "dist/_worker.js/wrangler.json"
+ - Original user's configuration: "wrangler.toml"
+ - Deploy configuration file: ".wrangler/deploy/config.json"
+Your Worker has access to the following bindings:
+Binding                                                                   Resource                  Mode
+env.CF_PAGES ("1")                                                        Environment Variable      local
+env.CF_PAGES_BRANCH ("main")                                              Environment Variable      local
+env.CF_PAGES_COMMIT_SHA ("e94d7b6d79f072e7cdd01071836032bd90640...")      Environment Variable      local
+env.CF_PAGES_URL ("https://e94d7b6.mihango-schools.pages...")             Environment Variable      local
+
+⎔ Starting local server...
+[wrangler:info] Ready on http://127.0.0.1:8081
+[wrangler:info] GET / 200 OK (367ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (68ms)
+[wrangler:info] GET / 200 OK (16ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (35ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (35ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (39ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (26ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] HEAD / 200 OK (9ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (36ms)
+[wrangler:info] GET / 200 OK (9ms)
+[wrangler:info] GET /school/crest.png 200 OK (88ms)
+[wrangler:info] GET /school/hero-lab.jpg 200 OK (101ms)
+[wrangler:info] GET /assets/styles-D3NwLZ0p.css 200 OK (68ms)
+[wrangler:info] GET /assets/index-Bg900lQR.js 200 OK (94ms)
+[wrangler:info] GET /assets/pearson-mark-BxfEbH_U.js 200 OK (59ms)
+[wrangler:info] GET /assets/routes-DkF_IEqb.js 200 OK (129ms)
+[wrangler:info] GET /assets/arrow-right-Dy2vpRtd.js 200 OK (163ms)
+[wrangler:info] GET /assets/profile-photo-R3VmRfft.js 200 OK (61ms)
+[wrangler:info] GET /assets/cta-band-EDauhkOM.js 200 OK (46ms)
+[wrangler:info] GET /school/building.webp 200 OK (56ms)
+[wrangler:info] GET /school/lab-focus.jpg 200 OK (40ms)
+[wrangler:info] GET /school/teacher-smile.jpg 200 OK (51ms)
+[wrangler:info] GET /school/lab-practical-class.jpg 200 OK (38ms)
+[wrangler:info] GET /school/teachers.jpg 200 OK (33ms)
+[wrangler:info] GET /school/basketball.jpg 200 OK (30ms)
+[wrangler:info] GET /school/chief-principal-portrait.jpg 200 OK (41ms)
+[wrangler:info] GET /school/principal-desk.jpg 200 OK (45ms)
+[wrangler:info] GET /school/lab-students-burette.jpg 200 OK (21ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (31ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (43ms)
+[wrangler:info] GET / 200 OK (13ms)
+[wrangler:info] GET /school/crest.png 200 OK (26ms)
+[wrangler:info] GET /school/hero-lab.jpg 200 OK (24ms)
+[wrangler:info] GET /assets/styles-D3NwLZ0p.css 200 OK (35ms)
+[wrangler:info] GET /assets/index-Bg900lQR.js 200 OK (45ms)
+[wrangler:info] GET /assets/routes-DkF_IEqb.js 200 OK (64ms)
+[wrangler:info] GET /assets/arrow-right-Dy2vpRtd.js 200 OK (64ms)
+[wrangler:info] GET /assets/pearson-mark-BxfEbH_U.js 200 OK (39ms)
+[wrangler:info] GET /assets/profile-photo-R3VmRfft.js 200 OK (35ms)
+[wrangler:info] GET /assets/cta-band-EDauhkOM.js 200 OK (26ms)
+[wrangler:info] GET /school/building.webp 200 OK (23ms)
+[wrangler:info] GET /school/lab-focus.jpg 200 OK (22ms)
+[wrangler:info] GET /school/teacher-smile.jpg 200 OK (27ms)
+[wrangler:info] GET /school/chief-principal-portrait.jpg 200 OK (42ms)
+[wrangler:info] GET /school/principal-desk.jpg 200 OK (49ms)
+[wrangler:info] GET /school/lab-practical-class.jpg 200 OK (55ms)
+[wrangler:info] GET /school/lab-students-burette.jpg 200 OK (28ms)
+[wrangler:info] GET /school/teachers.jpg 200 OK (28ms)
+[wrangler:info] GET /school/basketball.jpg 200 OK (40ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (23ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET /__app-env 404 Not Found (7ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (21ms)
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (19ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (17ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (22ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (16ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[wrangler:info] GET / 200 OK (25ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNOSENTRY RPC connection broken for non-DISCONNECTED reason.; exception = capnp/serialize-async.c++:813: failed: expected expectedSizeInWords <= options.traversalLimitInWords [31316837768 <= 8388608]; incoming RPC message exceeds size limit[0m
+
+  stack: /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5d505 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5c390 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fc18 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a5fd8d /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@5a22098 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59080 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a59570 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a2d160 /workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@3a51721
+
+
+[wrangler:info] GET / 200 OK (13ms)
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mUncaught Error: Network connection lost. [0m
+
+
+🪵  Logs were written to "/root/.config/.wrangler/logs/wrangler-2026-09-07_01-14-20_507.log"

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/kcse",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1596,
+      "bodyTextHash": "54d2e6ebd9a712f9b5be95dfc6c1eb4ad279ad50c50d7568ae7cf8117a7c3895",
+      "bodyTextPrefix": "Pearson Edexcel Accredited Centre · Njiru Sub-County, Nairobi, K",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/kcse.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mihang'o Junior & Senior High School",
+      "hasCanvas": false,
+      "bodyTextLen": 1421,
+      "bodyTextHash": "f2f8c8ebbd0e23a88660d813dbf2532ec90ad4e73582b8a69dcb2b09249183c7",
+      "bodyTextPrefix": "Mihang'o JUNIOR & SENIOR EDUCATION · 8-4-4 Form 3 and Form 4 The",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/kcse-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/kcse.json"
+}
